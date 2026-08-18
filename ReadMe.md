@@ -2,16 +2,16 @@
 
 <!--Header Name-->
 # Sparsh Prakash
-### Data & AI Platform Engineer — Backend · Distributed Data · LLM Systems
+### Data & AI Platform Engineer · Backend, Distributed Data, LLM Systems
 <br />
 
 <!--Start Intro-->
-<p align="left">I build data and AI infrastructure at scale, and I care about how systems actually behave under load — not just that they run, but why they stall, where state lives, and what breaks at the tail. My work sits at the layer between raw event streams and the services that depend on them: ingestion, durable orchestration, and turning AI/LLM models into reliable production systems.</p>
+<p align="left">I build data and AI infrastructure at scale, and I care about how systems actually behave under load: not just that they run, but why they stall, where state lives, and what breaks at the tail. My work sits at the layer between raw event streams and the services that depend on them, covering ingestion, durable orchestration, and turning AI/LLM models into reliable production systems.</p>
 
-- 📊 I build and own **data pipelines processing 100M+ events/day** — CDC ingestion with Debezium + Kafka/MSK into Amazon Redshift, holding sub-minute replication lag at that volume.
-- 🔧 I debug production at the systems level — diagnosed and remediated **buffer-lock contention and JVM heap exhaustion** under sustained load, turning a recurring P0 outage into a non-event.
-- 🤖 I build **LLM evaluation & serving infrastructure** — FastAPI backends, Langfuse tracing for per-run latency/cost, and RBAC-scoped APIs, shipped through CI/CD to ECS.
-- 📦 I authored **[helix-ir](https://pypi.org/project/helix-ir/)** (PyPI) — schema inference via **Algorithm R reservoir sampling**, a **type lattice** with join/meet/subsumes, **1NF normalization**, and multi-dialect DDL generation across six warehouses.
+- 📊 I build and own **data pipelines processing 100M+ events/day**, running CDC ingestion with Debezium + Kafka/MSK into Amazon Redshift and holding sub-minute replication lag at that volume.
+- 🔧 I debug production at the systems level. I diagnosed and remediated **buffer-lock contention and JVM heap exhaustion** under sustained load, turning a recurring P0 outage into a non-event.
+- 🤖 I build **LLM evaluation & serving infrastructure**: FastAPI backends, Langfuse tracing for per-run latency and cost, and RBAC-scoped APIs, shipped through CI/CD to ECS.
+- 📦 I authored **[helix-ir](https://pypi.org/project/helix-ir/)** (PyPI): schema inference via **Algorithm R reservoir sampling**, a **type lattice** with join/meet/subsumes, **1NF normalization**, and multi-dialect DDL generation across six warehouses.
 - 💻 More on my **[Portfolio](https://bysparsh.me/)** and technical writing on **[DEV](https://dev.to/bysparsh)**.
 <!--End Intro-->
 
@@ -32,9 +32,10 @@
 
 ## Currently Going Deep On
 
-- **Consensus & durable execution** — implementing Raft from first principles; reasoning about leader election, log replication, and what actually survives a mid-write node failure.
-- **Lakehouse internals** — Apache Iceberg and Delta Lake table formats, and how query engines plan, prune, and commit under the hood.
-- **Systems performance** — profiling latency at p99, backpressure, and where the bottleneck really is versus where it looks like it is.
+- **Database & infra internals:** how Kafka's log, partitions, and consumer groups actually work; Redis data structures and eviction; Postgres MVCC, indexing, and query planning.
+- **Consensus & durable execution:** implementing Raft from first principles, reasoning about leader election, log replication, and what actually survives a mid-write node failure.
+- **Lakehouse internals:** Apache Iceberg and Delta Lake table formats, and how query engines plan, prune, and commit under the hood.
+- **Systems performance:** profiling latency at p99, backpressure, and where the bottleneck really is versus where it looks like it is.
 
 ## Certifications
 
