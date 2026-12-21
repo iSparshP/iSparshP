@@ -1,52 +1,29 @@
-![image](https://github.com/iSparshP/iSparshP/assets/77487266/f8e69309-89bc-4602-9d79-e748b693f66f)<svg viewBox="-16 -32 880 192" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+<a href="https://sparsh.build">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iSparshP/iSparshP/main/card/card-dark.svg">
+    <img alt="A race bib for Sparsh Prakash. A small pixel runner jogs past the checkpoints so far: SRM, Refyne, a first marathon, Cognite, pull requests merged upstream, Chopmark and Alephgrid. The next start is a 50 km ultra. The strip below shows live GitHub numbers." src="https://raw.githubusercontent.com/iSparshP/iSparshP/main/card/card-light.svg" width="840">
+  </picture>
+</a>
 
-<!--Header Name-->
-# Sparsh Prakash
-### Data & AI Platform Engineer · Backend, Distributed Data, LLM Systems
-<br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iSparshP/iSparshP/main/card/builds-dark.svg">
+  <img alt="Builds: Chopmark, where coding agents propose Postgres row changes and a person approves each cell, and Alephgrid, a spreadsheet for tables too big for Excel." src="https://raw.githubusercontent.com/iSparshP/iSparshP/main/card/builds-light.svg" width="840">
+</picture>
 
-<!--Start Intro-->
-<p align="left">I build data and AI infrastructure at scale, and I care about how systems actually behave under load: not just that they run, but why they stall, where state lives, and what breaks at the tail. My work sits at the layer between raw event streams and the services that depend on them, covering ingestion, durable orchestration, and turning AI/LLM models into reliable production systems.</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iSparshP/iSparshP/main/card/results-dark.svg">
+  <img alt="Results sheet: pull requests merged upstream listed as finished, pull requests in review as still on the course, and the start list of upcoming races." src="https://raw.githubusercontent.com/iSparshP/iSparshP/main/card/results-light.svg" width="840">
+</picture>
 
-- 📊 I build and own **data pipelines processing 100M+ events/day**, running CDC ingestion with Debezium + Kafka/MSK into Amazon Redshift and holding sub-minute replication lag at that volume.
-- 🔧 I debug production at the systems level. I diagnosed and remediated **buffer-lock contention and JVM heap exhaustion** under sustained load, turning a recurring P0 outage into a non-event.
-- 🤖 I build **LLM evaluation & serving infrastructure**: FastAPI backends, Langfuse tracing for per-run latency and cost, and RBAC-scoped APIs, shipped through CI/CD to ECS.
-- 📦 I authored **[helix-ir](https://pypi.org/project/helix-ir/)** (PyPI): schema inference via **Algorithm R reservoir sampling**, a **type lattice** with join/meet/subsumes, **1NF normalization**, and multi-dialect DDL generation across six warehouses.
-- 💻 More on my **[Portfolio](https://bysparsh.me/)** and technical writing on **[DEV](https://dev.to/bysparsh)**.
-<!--End Intro-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iSparshP/iSparshP/main/card/lanes-dark.svg">
+  <img alt="Lanes: the four areas I work in. Data infrastructure (Parquet, Arrow, Iceberg, Hudi, Delta Lake, DataFusion, DuckDB, Spark, Redshift), streaming and CDC (Kafka, Amazon MSK, Debezium, Kafka Connect, Temporal, Airflow), AI and inference (LLM agents, MCP servers, evals, LiteLLM, Langfuse, SIMD vector kernels), and systems (Rust, Python, C++, SQL, TypeScript, Postgres, Docker, AWS, Azure)." src="https://raw.githubusercontent.com/iSparshP/iSparshP/main/card/lanes-light.svg" width="840">
+</picture>
 
----
+**I build things.** Right now that is [Chopmark](https://chopmark.dev) ([code](https://github.com/chopmark/chopmark), [npm](https://www.npmjs.com/package/chopmark)), an MCP server that lets coding agents propose changes to a Postgres database while a person approves every cell, and [Alephgrid](https://alephgrid.dev) ([code](https://github.com/alephgrid/alephgrid), [npm](https://www.npmjs.com/package/alephgrid), [PyPI](https://pypi.org/project/alephgrid/)), a spreadsheet for tables too big for Excel.
 
-<!--Languages and Tools Section-->
-## Tech Stack
+**Day job:** Software Engineer on the platform team at Cognite, working on Functions and Data Workflows. Before that I built the data and AI platform at Refyne.
 
-**Languages:** Python · Go · SQL · TypeScript · C++
+**Find me:** [sparsh.build](https://sparsh.build) · [LinkedIn](https://www.linkedin.com/in/isparshp/) · [every merged upstream PR](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AiSparshP+-user%3AiSparshP+-org%3Aalephgrid+-org%3Achopmark+-org%3ACSI-SRM-NCR-Chapter&type=pullrequests)
 
-**Data & Streaming:** Apache Kafka · Amazon MSK · Debezium (CDC) · Amazon Redshift · Databricks · Apache Spark · Airflow
-
-**Backend & Workflows:** FastAPI · Gin · REST APIs · Temporal · PostgreSQL · MongoDB · Redis
-
-**AI/ML:** LLM evaluation infrastructure · Langfuse · ONNX Runtime · embeddings · Computer Vision (YOLO, Faster R-CNN)
-
-**Cloud & DevOps:** AWS (ECS, Lambda, S3, IAM, EMR) · Docker · Terraform · ArgoCD · CI/CD
-
-## Currently Going Deep On
-
-- **Database & infra internals:** how Kafka's log, partitions, and consumer groups actually work; Redis data structures and eviction; Postgres MVCC, indexing, and query planning.
-- **Consensus & durable execution:** implementing Raft from first principles, reasoning about leader election, log replication, and what actually survives a mid-write node failure.
-- **Lakehouse internals:** Apache Iceberg and Delta Lake table formats, and how query engines plan, prune, and commit under the hood.
-- **Systems performance:** profiling latency at p99, backpressure, and where the bottleneck really is versus where it looks like it is.
-
-## Certifications
-
-- [Deep Learning Specialization](https://coursera.org/share/1e870292eca55bc82e8686ae06948650)
-- [Machine Learning Specialization](https://coursera.org/share/07897dab1b0fcaf9dca84e86103f9cdd)
-
----
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isparshp/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iSparshP)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sparsh.prakash03@gmail.com)
-[![DEV](https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/bysparsh)
+<sub>The cards are SVGs redrawn by <a href="card/build.py">card/build.py</a> every six hours.</sub>
