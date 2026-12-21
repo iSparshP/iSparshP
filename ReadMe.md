@@ -25,5 +25,3 @@
 **Day job:** Software Engineer on the platform team at Cognite, working on Functions and Data Workflows. Before that I built the data and AI platform at Refyne.
 
 **Find me:** [sparsh.build](https://sparsh.build) · [LinkedIn](https://www.linkedin.com/in/isparshp/) · [every merged upstream PR](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AiSparshP+-user%3AiSparshP+-org%3Aalephgrid+-org%3Achopmark+-org%3ACSI-SRM-NCR-Chapter&type=pullrequests)
-
-<sub>The cards are SVGs redrawn by <a href="card/build.py">card/build.py</a> every six hours.</sub>
